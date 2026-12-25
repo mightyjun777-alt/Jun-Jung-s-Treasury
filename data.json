@@ -175,15 +175,15 @@
     "postMarketPrice": null
   },
   "BTC": {
-    "price": 49446.4,
-    "changePercent": 0.53,
+    "price": 49761.64,
+    "changePercent": 1.17,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "ETH": {
-    "price": 1569.56,
-    "changePercent": 0.61,
+    "price": 1585.3,
+    "changePercent": 1.62,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
@@ -231,15 +231,15 @@
     "postMarketPrice": null
   },
   "KRW": {
-    "price": 1342.14,
-    "changePercent": 0.44,
+    "price": 1332.78,
+    "changePercent": -0.26,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "EURUSD": {
-    "price": 1.0716,
-    "changePercent": 0.39,
+    "price": 1.0704,
+    "changePercent": 0.28,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
