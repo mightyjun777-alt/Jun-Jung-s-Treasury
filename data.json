@@ -175,15 +175,15 @@
     "postMarketPrice": null
   },
   "BTC": {
-    "price": 49795.25,
-    "changePercent": 3.67,
+    "price": 51088.38,
+    "changePercent": 6.36,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "ETH": {
-    "price": 1583.04,
-    "changePercent": 3.05,
+    "price": 1644.36,
+    "changePercent": 7.04,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
@@ -231,71 +231,71 @@
     "postMarketPrice": null
   },
   "KRW": {
-    "price": 1334.65,
-    "changePercent": -0.19,
+    "price": 1329.09,
+    "changePercent": -0.11,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "EURUSD": {
-    "price": 1.0601,
-    "changePercent": -0.7,
+    "price": 1.0595,
+    "changePercent": -0.32,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "USDJPY": {
-    "price": 162.39,
-    "changePercent": -0.12,
+    "price": 162.37,
+    "changePercent": -0.23,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "DXY": {
-    "price": 106.98,
-    "changePercent": 0.16,
+    "price": 106.99,
+    "changePercent": -0.01,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "WTI": {
-    "price": 77.42,
-    "changePercent": -4.76,
+    "price": 78.88,
+    "changePercent": -2.96,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "BRENT": {
-    "price": 85.46,
-    "changePercent": -5.73,
+    "price": 86.97,
+    "changePercent": -4.06,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "GOLD": {
-    "price": 3534.5,
-    "changePercent": -2.32,
+    "price": 3580.3,
+    "changePercent": -1.06,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "SILVER": {
-    "price": 40.65,
-    "changePercent": -1.96,
+    "price": 41.81,
+    "changePercent": 0.85,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "NATGAS": {
     "price": 2.76,
-    "changePercent": -22.04,
+    "changePercent": -22.07,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "COPPER": {
-    "price": 5.51,
-    "changePercent": 1.81,
+    "price": 6.1,
+    "changePercent": 12.75,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
