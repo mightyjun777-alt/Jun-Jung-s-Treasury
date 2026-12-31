@@ -1,301 +1,301 @@
 {
   "COHR": {
-    "price": 237.81,
-    "changePercent": -2.74,
+    "price": 239.46,
+    "changePercent": -2.07,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "CRM": {
-    "price": 151.16,
-    "changePercent": -1.17,
+    "price": 152.53,
+    "changePercent": -0.27,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "DECK": {
-    "price": 72.33,
-    "changePercent": -1.53,
+    "price": 72.54,
+    "changePercent": -1.24,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "GLW": {
-    "price": 101.25,
-    "changePercent": -3.05,
+    "price": 102.44,
+    "changePercent": -1.91,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "IONQ": {
-    "price": 32.73,
-    "changePercent": -3.49,
+    "price": 32.49,
+    "changePercent": -4.22,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "NOW": {
-    "price": 80.05,
-    "changePercent": -1.2,
+    "price": 81.63,
+    "changePercent": 0.75,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "NVO": {
-    "price": 39.45,
-    "changePercent": -0.97,
+    "price": 39.7,
+    "changePercent": -0.33,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "PL": {
-    "price": 11.3,
-    "changePercent": -2.92,
+    "price": 11.53,
+    "changePercent": -0.95,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "RDDT": {
-    "price": 104.14,
-    "changePercent": -3.21,
+    "price": 104.87,
+    "changePercent": -2.53,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "ZETA": {
-    "price": 35.75,
-    "changePercent": -1.81,
+    "price": 36.48,
+    "changePercent": 0.19,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "AMZN": {
-    "price": 268.22,
-    "changePercent": -1.33,
+    "price": 270.02,
+    "changePercent": -0.67,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "ASML": {
-    "price": 1344.37,
-    "changePercent": -1.7,
+    "price": 1354.29,
+    "changePercent": -0.98,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "IREN": {
-    "price": 12.45,
-    "changePercent": -4.52,
+    "price": 12.63,
+    "changePercent": -3.14,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "JEPQ": {
-    "price": 53.66,
-    "changePercent": -2.69,
+    "price": 54.04,
+    "changePercent": -2.01,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "META": {
-    "price": 694.54,
-    "changePercent": -1.51,
+    "price": 703.13,
+    "changePercent": -0.29,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "MRVL": {
-    "price": 153.76,
-    "changePercent": -2.66,
+    "price": 155.54,
+    "changePercent": -1.53,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "MU": {
-    "price": 677.97,
-    "changePercent": -2.9,
+    "price": 680.03,
+    "changePercent": -2.61,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "PGY": {
-    "price": 13.57,
-    "changePercent": -3.72,
+    "price": 13.81,
+    "changePercent": -2.02,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "SEZL": {
-    "price": 136.48,
-    "changePercent": -2.05,
+    "price": 137.36,
+    "changePercent": -1.42,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "TEM": {
-    "price": 63.52,
-    "changePercent": -1.9,
+    "price": 64.15,
+    "changePercent": -0.93,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "TSLA": {
-    "price": 384.56,
-    "changePercent": -0.77,
+    "price": 389.99,
+    "changePercent": 0.63,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "COPX": {
-    "price": 63.02,
-    "changePercent": 7.54,
+    "price": 62.87,
+    "changePercent": 7.29,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "SLV": {
-    "price": 38.38,
-    "changePercent": 5.37,
+    "price": 38.03,
+    "changePercent": 4.42,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "VOO": {
-    "price": 661.52,
-    "changePercent": -1.39,
+    "price": 665.01,
+    "changePercent": -0.87,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "AAPL": {
-    "price": 335.98,
-    "changePercent": -1.18,
+    "price": 337.33,
+    "changePercent": -0.78,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "BTC": {
-    "price": 49066.66,
-    "changePercent": -1.75,
+    "price": 49231.61,
+    "changePercent": -1.41,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "ETH": {
-    "price": 1580.38,
-    "changePercent": -0.89,
+    "price": 1594.92,
+    "changePercent": 0.02,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "SPX": {
-    "price": 7225.35,
-    "changePercent": -1.45,
+    "price": 7265.61,
+    "changePercent": -0.9,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "DJI": {
-    "price": 49288.94,
-    "changePercent": -1.35,
+    "price": 49520.78,
+    "changePercent": -0.88,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "IXIC": {
-    "price": 24311.07,
-    "changePercent": -1.69,
+    "price": 24493.17,
+    "changePercent": -0.96,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "RUT": {
-    "price": 2603.8,
-    "changePercent": -1.56,
+    "price": 2621.44,
+    "changePercent": -0.9,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "VIX": {
-    "price": 19.11,
-    "changePercent": 13.61,
+    "price": 17.69,
+    "changePercent": 5.17,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "US10Y": {
     "price": 5.2,
-    "changePercent": 2.77,
+    "changePercent": 2.85,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "KRW": {
-    "price": 1330.12,
-    "changePercent": -0.03,
+    "price": 1330.31,
+    "changePercent": -0.02,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "EURUSD": {
-    "price": 1.0549,
-    "changePercent": -0.76,
+    "price": 1.054,
+    "changePercent": -0.84,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "USDJPY": {
-    "price": 162.86,
-    "changePercent": 0.08,
+    "price": 162.75,
+    "changePercent": 0.01,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "DXY": {
-    "price": 107.41,
-    "changePercent": 0.38,
+    "price": 107.45,
+    "changePercent": 0.42,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "WTI": {
-    "price": 80.56,
-    "changePercent": 0.84,
+    "price": 80.64,
+    "changePercent": 0.94,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "BRENT": {
-    "price": 89.49,
-    "changePercent": -0.73,
+    "price": 90.26,
+    "changePercent": 0.12,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "GOLD": {
-    "price": 3590.8,
-    "changePercent": -0.34,
+    "price": 3588.9,
+    "changePercent": -0.39,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "SILVER": {
-    "price": 42.59,
-    "changePercent": 2.48,
+    "price": 42.54,
+    "changePercent": 2.38,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "NATGAS": {
-    "price": 2.68,
-    "changePercent": -10.21,
+    "price": 2.7,
+    "changePercent": -9.71,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
   },
   "COPPER": {
     "price": 6.03,
-    "changePercent": 11.76,
+    "changePercent": 11.7,
     "marketState": null,
     "preMarketPrice": null,
     "postMarketPrice": null
